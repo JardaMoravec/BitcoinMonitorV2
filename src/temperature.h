@@ -2,9 +2,9 @@
 #define TEMPERATURE_H
 
 #include "config.h"
+#include <Adafruit_SHT4x.h>
 #include <Arduino.h>
-#include <DallasTemperature.h>
-#include <OneWire.h>
+#include <Wire.h>
 
 class TemperatureManager {
   public:
@@ -18,10 +18,10 @@ class TemperatureManager {
     float getLastTemperature(int index) const { return lastTemps[index]; }
 
   private:
-    OneWire oneWire;
-    DallasTemperature sensors;
-    DeviceAddress tempDevices[MAX_SENSORS];
+    Adafruit_SHT4x sht4;
     float lastTemps[MAX_SENSORS];
+    float pendingTemp;
+    bool pendingValid;
     int sensorCount;
 };
 

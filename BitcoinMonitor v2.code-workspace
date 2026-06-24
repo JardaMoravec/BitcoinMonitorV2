@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"platformio-ide.useBuiltinPIOCore": false,
+		"platformio-ide.useBuiltinPython": false,
+		"platformio-ide.customPATH": "C:\\Users\\jara\\.platformio\\penv\\Scripts",
+		"platformio-ide.disablePIOHomeStartup": true
+	}
+}
